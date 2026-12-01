@@ -13,17 +13,16 @@ image = (
     .pip_install(
         "torch==2.8.0",
         "torchvision==0.23.0",
-        "git+https://github.com/huggingface/diffusers",
-        "transformers==4.57.1",
+        "diffusers==0.43.0",
+        "transformers>=5.0",
         "accelerate",
         "safetensors",
         "peft",
-        "huggingface_hub[hf_transfer]",
+        "huggingface_hub",
         "Pillow",
         "requests",
         "fastapi[standard]",
     )
-    .env({"HF_HUB_ENABLE_HF_TRANSFER": "1"})
 )
 
 
